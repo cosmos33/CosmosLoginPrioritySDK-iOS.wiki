@@ -1,4 +1,4 @@
-Welcome to the CosmosLoginPrioritySDK-iOS wiki!
+
 
 1.3 解决短时间内重新登录异常问题
 
