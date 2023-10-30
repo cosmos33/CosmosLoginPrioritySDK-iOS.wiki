@@ -1,4 +1,19 @@
+0.1.4 体验版 支持mob
+  sdk位置:
+  pod 'CosmosLoginPrioritySDK', :git => 'git@github.com:cosmos33/CosmosLoginPrioritySDK-iOS.git', :branch => 'dev'
+  
+  初始化:
+  操作和之前相同,需要增加配置一对新的appid:  
+  CosmosOperatorLoginManager.registerAppId("", appKey: "", type: .mob, encrypType: nil)
 
+  是否使用mob进行一键登录:
+  CosmosOperatorLoginManager.setMobEnagle(true)
+
+  验证:
+  if let jsonDict = dict["sdkJson"] as? [String:Any] {
+      dict["sdkJson"] = jsonDict.jsonString
+  }
+  把sdkJson下数据,以json形式透传给服务器即可
 
 0.1.3 解决短时间内重新登录异常问题
 
