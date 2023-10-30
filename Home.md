@@ -1,4 +1,6 @@
 0.1.4 体验版 支持mob
+
+
   sdk位置:
   pod 'CosmosLoginPrioritySDK', :git => 'git@github.com:cosmos33/CosmosLoginPrioritySDK-iOS.git', :branch => 'dev'
   
