@@ -2,12 +2,15 @@
   sdk位置:
   pod 'CosmosLoginPrioritySDK', :git => 'git@github.com:cosmos33/CosmosLoginPrioritySDK-iOS.git', :branch => 'dev'
   
+
   初始化:
   操作和之前相同,需要增加配置一对新的appid:  
   CosmosOperatorLoginManager.registerAppId("", appKey: "", type: .mob, encrypType: nil)
 
+
   是否使用mob进行一键登录:
   CosmosOperatorLoginManager.setMobEnagle(true)
+
 
   验证:
   if let jsonDict = dict["sdkJson"] as? [String:Any] {
